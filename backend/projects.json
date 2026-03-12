@@ -1,0 +1,16 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "wetrd",
+      "tagline": "sdfgdf",
+      "description": "sfdhgf",
+      "extra": "dfjhg",
+      "technologies": [],
+      "link": null,
+      "imageUrl": "http://localhost:8000/uploads/7d41dd5f-1ecd-43f5-b002-f2d7f3759691.png",
+      "visible": false
+    }
+  ],
+  "next_id": 2
+}

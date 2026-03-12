@@ -1,0 +1,53 @@
+{
+  "heroDescription": "I build intelligent systems that understand the visual world using deep learning, YOLO object detection, and end\u2011to\u2011end computer vision pipelines.",
+  "heroChips": [
+    "Python",
+    "Computer Vision",
+    "YOLO",
+    "Deep Learning"
+  ],
+  "aboutParagraph": "I'm an AI/ML engineer with a B.Tech \u2026",
+  "about": {
+    "education": "B.Tech, ECE",
+    "focus": "Computer vision, YOLO, real\u2011time ML systems",
+    "keyProject": "Traffic Management System with YOLO + ANPR"
+  },
+  "skills": {
+    "languages": [
+      "Python",
+      "SQL",
+      "Java"
+    ],
+    "aiMl": [
+      "Machine Learning",
+      "Deep Learning",
+      "Computer Vision",
+      "YOLO"
+    ],
+    "tools": [
+      "OpenCV",
+      "TensorFlow",
+      "PyTorch",
+      "Git",
+      "Docker"
+    ]
+  },
+  "experience": [
+    {
+      "label": "FullTime",
+      "title": "AI / Computer Vision Intern",
+      "date": "2024 \u00b7 Traffic Management System",
+      "description": "...",
+      "bullets": [
+        "Implemented YOLO-based vehicle \u2026",
+        "Processed ANPR camera frames \u2026",
+        "Helped tune models \u2026"
+      ]
+    }
+  ],
+  "resumeUrl": "https://example.com/neeraj_resume.pdf",
+  "contact": {
+    "linkedin": "https://www.linkedin.com/in/neeraj-kotagiri",
+    "github": "https://github.com/yourusername"
+  }
+}
